@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Noto+Serif+KR:wght@200..900&display=swap');
+
+@theme {
+  --color-wedding-pink-50: #fff0f3;
+  --color-wedding-pink-100: #ffe0e8;
+  --color-wedding-pink-200: #ffc2d1;
+  --color-wedding-pink-300: #ffa3ba;
+  --color-wedding-pink-400: #ff85a3;
+  --color-wedding-pink-500: #ff668c;
+  --color-wedding-pink-600: #eb4d75;
+  --color-wedding-pink-700: #c73359;
+  --color-wedding-pink-800: #a62b4b;
+  --color-wedding-pink-900: #8c2844;
+  --color-wedding-pink-950: #4d1021;
+
+  --color-wedding-gold: #d4af37;
+
+  --font-sans: "Gowun Dodum", sans-serif;
+  --font-serif: "Noto Serif KR", serif;
+}
+
+body {
+  @apply bg-wedding-pink-50 text-gray-800 font-sans;
+}
